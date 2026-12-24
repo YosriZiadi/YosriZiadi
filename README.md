@@ -16,7 +16,7 @@
 
 Three internships deep across **full-stack**, **AI (LLM + RAG)**, and **business intelligence**. Most recently spent five months building Le Bosphore's AI-powered HR platform from the ground up — conversational RAG assistant on top of Groq, three Dockerized services behind Nginx with SSL on a VPS, configurable workflow engine, RBAC with JWT + TOTP 2FA, the works.
 
-I ship in **Arabic**, **French (B2 TCF)**, and **English (C1 IELTS)**. Headed to **France** next — master's or cycle ingénieur.
+I ship in **Arabic**, **French (B2 TCF)**, and **English (C1 IELTS)**.
 
 <br/>
 
@@ -30,14 +30,13 @@ I ship in **Arabic**, **French (B2 TCF)**, and **English (C1 IELTS)**. Headed to
   came_from:      B.Sc. Software Engineering @ ISTIC  (mention très bien)
   shipped:        3 internships — full-stack · LLM + RAG · BI
   building:       conversational AI, data platforms, dockerized systems
-  next:           master's / cycle ingénieur in France
-  curious_about:  fintech, AI infra, how real systems hold together
+  curious_about:  fintech, AI infra, how real systems hold together, how data flows
   mood:           caffeinated, cautiously optimistic
 ```
 
 <br/>
 
-## 🛠 things i've built
+## 🛠 things   i've built
 
 <table>
 <tr>
@@ -105,5 +104,5 @@ Full-stack web app with authentication and real-time validation. FastAPI backend
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:0A1128&height=100&section=footer&reversal=true" alt="footer wave"/>
   <br/>
-  <sub><i>⚡ "what's the worst that could happen?" — famous last words, every debug session ⚡</i></sub>
+  <sub><i>⚡ "what's the worst that could happen?"⚡</i></sub>
 </div>
