@@ -94,11 +94,6 @@ Full-stack web app with authentication and real-time validation. FastAPI backend
   <a href="https://linkedin.com/in/yosri-ziadi"><img src="https://img.shields.io/badge/linkedin-0A1128?style=for-the-badge&logo=linkedin&logoColor=00d4ff&labelColor=000814" alt="LinkedIn"/></a>
   <a href="mailto:yosriziadi22@gmail.com"><img src="https://img.shields.io/badge/email-0A1128?style=for-the-badge&logo=gmail&logoColor=00d4ff&labelColor=000814" alt="Email"/></a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YosriZiadi&color=00d4ff&style=flat-square&label=profile+views" alt="profile views"/>
-</p>
-
 ---
 
 <div align="center">
